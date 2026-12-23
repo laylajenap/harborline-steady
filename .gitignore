@@ -1,0 +1,6 @@
+# Bot runtime state — never committed (holds the live order counter).
+bot-state.json
+bot.log
+# Local secrets — never committed.
+.env
+*.key
